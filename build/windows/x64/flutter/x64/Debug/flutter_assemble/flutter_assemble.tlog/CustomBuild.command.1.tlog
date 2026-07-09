@@ -1,0 +1,28 @@
+^C:\USERS\ENRYP\DOCUMENTS\MULTIPLATAFORMA\GUIA LL PARCIAL\GUIALLPARCIAL\BUILD\WINDOWS\X64\CMAKEFILES\2AA16628A2A8E161E8CC120C38D4F9CC\FLUTTER_WINDOWS.DLL.RULE
+setlocal
+"C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E env FLUTTER_ROOT=C:\flutter "PROJECT_DIR=C:\Users\enryp\Documents\Multiplataforma\guia ll parcial\guiallparcial" FLUTTER_ROOT=C:\flutter "FLUTTER_EPHEMERAL_DIR=C:\Users\enryp\Documents\Multiplataforma\guia ll parcial\guiallparcial\windows\flutter\ephemeral" "PROJECT_DIR=C:\Users\enryp\Documents\Multiplataforma\guia ll parcial\guiallparcial" "FLUTTER_TARGET=C:\Users\enryp\Documents\Multiplataforma\guia ll parcial\guiallparcial\lib\main.dart" DART_DEFINES=RkxVVFRFUl9WRVJTSU9OPTMuNDQuMA==,RkxVVFRFUl9DSEFOTkVMPXN0YWJsZQ==,RkxVVFRFUl9HSVRfVVJMPWh0dHBzOi8vZ2l0aHViLmNvbS9mbHV0dGVyL2ZsdXR0ZXIuZ2l0,RkxVVFRFUl9GUkFNRVdPUktfUkVWSVNJT049NTU5ZmZhM2Y3NQ==,RkxVVFRFUl9FTkdJTkVfUkVWSVNJT049NGM1MjVkYWM1ZQ==,RkxVVFRFUl9EQVJUX1ZFUlNJT049My4xMi4w DART_OBFUSCATION=false TRACK_WIDGET_CREATION=true TREE_SHAKE_ICONS=false "PACKAGE_CONFIG=C:\Users\enryp\Documents\Multiplataforma\guia ll parcial\guiallparcial\.dart_tool\package_config.json" C:/flutter/packages/flutter_tools/bin/tool_backend.bat windows-x64 Debug
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\ENRYP\DOCUMENTS\MULTIPLATAFORMA\GUIA LL PARCIAL\GUIALLPARCIAL\BUILD\WINDOWS\X64\CMAKEFILES\C6FCE605B309EFB4F8AC5FDD1C18AA4D\FLUTTER_ASSEMBLE.RULE
+setlocal
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\ENRYP\DOCUMENTS\MULTIPLATAFORMA\GUIA LL PARCIAL\GUIALLPARCIAL\WINDOWS\FLUTTER\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" "-SC:/Users/enryp/Documents/Multiplataforma/guia ll parcial/guiallparcial/windows" "-BC:/Users/enryp/Documents/Multiplataforma/guia ll parcial/guiallparcial/build/windows/x64" --check-stamp-file "C:/Users/enryp/Documents/Multiplataforma/guia ll parcial/guiallparcial/build/windows/x64/flutter/CMakeFiles/generate.stamp"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

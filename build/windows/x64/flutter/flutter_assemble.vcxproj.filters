@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\enryp\Documents\Multiplataforma\guia ll parcial\guiallparcial\build\windows\x64\CMakeFiles\2aa16628a2a8e161e8cc120c38d4f9cc\flutter_windows.dll.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\enryp\Documents\Multiplataforma\guia ll parcial\guiallparcial\build\windows\x64\CMakeFiles\c6fce605b309efb4f8ac5fdd1c18aa4d\flutter_assemble.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\enryp\Documents\Multiplataforma\guia ll parcial\guiallparcial\windows\flutter\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="C:\Users\enryp\Documents\Multiplataforma\guia ll parcial\guiallparcial\build\windows\x64\flutter\CMakeFiles\flutter_assemble" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{3379F7F0-CA28-358F-93C9-096B31703126}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
