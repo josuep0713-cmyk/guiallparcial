@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'formulario_productos.dart';
 import 'formulario_proveedores.dart';
 import 'formulario_compras.dart';
+import 'formulario_clientes.dart';
 import 'inventario_productos.dart';
 import 'informacion.dart';
 
@@ -65,6 +66,18 @@ class MenuPrincipal extends StatelessWidget {
                 );
               },
               child: const Text('Inventario de Productos'),
+            ),
+            const SizedBox(height: 10),
+            ElevatedButton(
+              onPressed: () {
+                Navigator.push(
+                  context,
+                  MaterialPageRoute(
+                    builder: (context) => const FormularioClientes(),
+                  ),
+                );
+              },
+              child: const Text('Registro de Clientes'),
             ),
             const SizedBox(height: 10),
             ElevatedButton(

@@ -33,7 +33,7 @@ class _InventarioProductosState extends State<InventarioProductos> {
                         crossAxisAlignment: CrossAxisAlignment.start,
                         children: [
                           Text('Categoría: ${producto.categoria}'),
-                          Text('Precio: Q${producto.precio.toStringAsFixed(2)}'),
+                          Text('Precio: L${producto.precio.toStringAsFixed(2)}'),
                           Text('Cantidad disponible: ${producto.cantidad}'),
                         ],
                       ),

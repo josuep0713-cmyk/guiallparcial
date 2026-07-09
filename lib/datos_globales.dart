@@ -46,8 +46,23 @@ class Purchase {
   });
 }
 
+class Client {
+  final String id;
+  final String nombre;
+  final String telefono;
+  final String correo;
+
+  Client({
+    required this.id,
+    required this.nombre,
+    required this.telefono,
+    required this.correo,
+  });
+}
+
 class DatosGlobales {
   static final List<Product> productos = [];
   static final List<Supplier> proveedores = [];
   static final List<Purchase> compras = [];
+  static final List<Client> clientes = [];
 }
